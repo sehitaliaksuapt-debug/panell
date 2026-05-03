@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hizmet Plus Executive Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@600;700;800&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface": "#1a1c1e",
+                      "secondary-fixed-dim": "#c3c7cb",
+                      "surface-bright": "#faf9fc",
+                      "inverse-surface": "#2f3033",
+                      "surface-container": "#eeedf1",
+                      "error": "#ba1a1a",
+                      "on-tertiary": "#ffffff",
+                      "secondary": "#5a5f62",
+                      "primary": "#022448",
+                      "surface-tint": "#455f87",
+                      "on-tertiary-container": "#c69b5f",
+                      "secondary-fixed": "#dfe3e7",
+                      "primary-container": "#1e3a5f",
+                      "on-secondary": "#ffffff",
+                      "on-surface-variant": "#43474e",
+                      "secondary-container": "#dce0e4",
+                      "tertiary-container": "#503300",
+                      "tertiary-fixed-dim": "#edbf7f",
+                      "on-secondary-fixed-variant": "#43474b",
+                      "on-tertiary-fixed": "#291800",
+                      "tertiary-fixed": "#ffddb2",
+                      "on-primary": "#ffffff",
+                      "on-background": "#1a1c1e",
+                      "outline-variant": "#c4c6cf",
+                      "primary-fixed": "#d5e3ff",
+                      "on-tertiary-fixed-variant": "#60410c",
+                      "surface-container-highest": "#e3e2e6",
+                      "on-secondary-container": "#5e6367",
+                      "on-primary-container": "#8aa4cf",
+                      "surface-container-high": "#e9e7eb",
+                      "surface-dim": "#dad9dd",
+                      "surface-container-lowest": "#ffffff",
+                      "on-error": "#ffffff",
+                      "background": "#020617",
+                      "surface": "#0B1120",
+                      "on-error-container": "#93000a",
+                      "error-container": "#ffdad6",
+                      "primary-fixed-dim": "#adc8f5",
+                      "on-primary-fixed-variant": "#2d486d",
+                      "inverse-primary": "#adc8f5",
+                      "tertiary": "#341f00",
+                      "on-primary-fixed": "#001c3b",
+                      "outline": "#74777f",
+                      "surface-container-low": "#f4f3f7",
+                      "inverse-on-surface": "#f1f0f4",
+                      "on-secondary-fixed": "#171c1f",
+                      "surface-variant": "#e3e2e6"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "lg": "24px",
+                      "xs": "4px",
+                      "margin": "32px",
+                      "sm": "8px",
+                      "unit": "4px",
+                      "xl": "48px",
+                      "gutter": "24px"
+              },
+              "fontFamily": {
+                      "h1": ["manrope"],
+                      "label": ["inter"],
+                      "h3": ["manrope"],
+                      "body-sm": ["inter"],
+                      "h2": ["manrope"],
+                      "button": ["manrope"],
+                      "body-md": ["inter"]
+              },
+              "fontSize": {
+                      "h1": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                      "label": ["12px", {"lineHeight": "1", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                      "h3": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                      "h2": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "button": ["14px", {"lineHeight": "1", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .deep-sea-gradient {
+            background: radial-gradient(circle at top right, #1e3a5f 0%, #020617 100%);
+        }
+    </style>
+</head>
+<body class="bg-[#020617] text-white font-body-md min-h-screen selection:bg-primary-container selection:text-white">
+<!-- Top Navigation Anchor -->
+<header class="bg-white/80 dark:bg-slate-950/80 backdrop-blur-md border-b border-white/10 sticky top-0 z-50">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="hidden md:flex gap-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-white transition-colors font-manrope text-sm font-medium tracking-tight" href="#">Ana Sayfa</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-white transition-colors font-manrope text-sm font-medium tracking-tight" href="#">Özellikler</a>
+</div>
+<div class="text-xl font-bold text-[#1E3A5F] dark:text-white font-h2 tracking-tighter flex items-center gap-2">
+<span class="material-symbols-outlined text-[#22C55E]">admin_panel_settings</span>
+                Hizmet Plus
+            </div>
+<div class="flex items-center gap-4">
+<span class="text-slate-400 font-label">Hoş geldin, Admin</span>
+<button class="bg-[#22C55E] text-white px-4 py-2 rounded-lg font-button text-xs transition-transform active:scale-[0.98]">Giriş Yap</button>
+</div>
+</div>
+</header>
+<!-- Side Navigation Sidebar (Internal Application Context) -->
+<!-- Main Content Area -->
+<main class="pt-8 pb-20 px-6 md:px-12 max-w-[1600px] mx-auto min-h-screen">
+<!-- Welcome Header Section -->
+<section class="mb-12 relative overflow-hidden rounded-3xl p-8 md:p-12 glass-card">
+<div class="relative z-10">
+<span class="text-[#22C55E] font-label font-bold tracking-[0.2em] uppercase block mb-4">Sistem Durumu: Çevrimiçi</span>
+<h2 class="font-h1 text-white mb-4">Hoş geldin, Admin</h2>
+<p class="text-slate-400 max-w-2xl font-body-md">Hizmet Plus Executive Dashboard üzerinden tüm bina operasyonlarını, sakin taleplerini ve finansal tabloları gerçek zamanlı olarak takip edebilirsiniz.</p>
+</div>
+<!-- Decorative image used as background overlay -->
+<div class="absolute right-0 top-0 w-1/3 h-full opacity-20 pointer-events-none">
+<img class="w-full h-full object-cover" data-alt="A high-tech digital visualization showing interconnected data nodes and glowing architectural schematics against a deep obsidian background. The visual style is sleek and corporate, utilizing a palette of deep navy blues and vibrant emerald greens to represent operational flow and system efficiency. Soft atmospheric lighting creates a sense of depth and modern sophistication in a professional workspace setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbEh6FqK6h_4cmDkStA4q1bSnlsKXpmyz5FHKLkvpn6j3-Qw-xwU2C_snaw7VWPn3O1s7gx8NV-8YO_hGnbuGWwmjw2MgIrA7lpJt90byhPBQdGQH11ZDavShIcZOf14Pxnzn_p2yG88Tq0yE1wHYRKkO9wkR_O8KLpVYimKF1vg8BGU1KUuM4G3jAQ-vb7FjkIoxCpnyOvRFpZdXIGIPQEUmxY_IgGfnJGKmChbjd3qjVantAN2eaauch_a62v7HkfXBds2u33ROD"/>
+</div>
+</section>
+<!-- Main Bento Grid Tiles -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+<!-- Tile 1: Yönetici Paneli -->
+<a class="glass-card p-8 rounded-[2rem] group hover:bg-white/10 transition-all duration-300 cursor-pointer flex flex-col justify-between aspect-square" href="https://hizmet-plus.web.app/yonetici.html">
+<div class="bg-primary-container w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-3xl text-[#22C55E]" data-weight="fill" style="font-variation-settings: 'FILL' 1;">admin_panel_settings</span>
+</div>
+<div>
+<h3 class="font-h2 text-white mb-2">Yönetici Paneli</h3>
+<p class="text-slate-400 text-sm font-body-sm mb-6">Sistem yetkilerini ve global ayarları buradan yapılandırın.</p>
+<div class="flex items-center gap-2 text-xs font-label text-slate-500">
+<span class="flex h-2 w-2 rounded-full bg-[#22C55E]"></span>
+                        4 Aktif Yönetici
+                    </div>
+</div>
+</a>
+<!-- Tile 2: Sakin Paneli -->
+<a class="glass-card p-8 rounded-[2rem] group hover:bg-white/10 transition-all duration-300 cursor-pointer flex flex-col justify-between aspect-square" href="https://hizmet-plus.web.app/sakin.html">
+<div class="bg-primary-container w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-3xl text-[#22C55E]">groups</span>
+</div>
+<div>
+<h3 class="font-h2 text-white mb-2">Sakin Paneli</h3>
+<p class="text-slate-400 text-sm font-body-sm mb-6">Daire sahipleri ve kiracıların iletişim bilgilerini yönetin.</p>
+<div class="flex items-center gap-2 text-xs font-label text-slate-500">
+<span class="material-symbols-outlined text-sm">person</span>
+                        1,240 Kayıtlı Sakin
+                    </div>
+</div>
+</a>
+<!-- Tile 3: Teklif Paneli -->
+<a class="glass-card p-8 rounded-[2rem] group hover:bg-white/10 transition-all duration-300 cursor-pointer flex flex-col justify-between aspect-square" href="https://sehitaliaksuapt-debug.github.io/teklif/">
+<div class="bg-primary-container w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-3xl text-[#22C55E]">description</span>
+</div>
+<div>
+<h3 class="font-h2 text-white mb-2">Teklif Paneli</h3>
+<p class="text-slate-400 text-sm font-body-sm mb-6">Gelen iş tekliflerini ve servis sözleşmelerini inceleyin.</p>
+<div class="flex items-center gap-2 text-xs font-label text-slate-500">
+<span class="material-symbols-outlined text-sm">pending_actions</span>
+                        12 Bekleyen Onay
+                    </div>
+</div>
+</a>
+<!-- Tile 4 (Span 2 for layout variety): Not Paneli -->
+<a class="glass-card p-8 rounded-[2rem] group hover:bg-white/10 transition-all duration-300 cursor-pointer flex items-center justify-between col-span-1 md:col-span-2" href="https://sehitaliaksuapt-debug.github.io/notlar/">
+<div class="flex items-center gap-8">
+<div class="bg-primary-container w-20 h-20 rounded-2xl flex items-center justify-center group-hover:rotate-6 transition-transform duration-300">
+<span class="material-symbols-outlined text-4xl text-[#22C55E]">sticky_note_2</span>
+</div>
+<div>
+<h3 class="font-h2 text-white mb-1">Not Paneli</h3>
+<p class="text-slate-400 text-sm font-body-sm">Günlük operasyonel notlar ve hatırlatıcılar.</p>
+</div>
+</div>
+<div class="hidden md:block">
+<span class="material-symbols-outlined text-4xl text-white/10 group-hover:text-white/20 transition-colors">edit_note</span>
+</div>
+</a>
+<!-- Tile 5: Bilanço Paneli -->
+<a class="glass-card p-8 rounded-[2rem] group hover:bg-white/10 transition-all duration-300 cursor-pointer flex flex-col justify-between aspect-square" href="https://sehitaliaksuapt-debug.github.io/bilanco/">
+<div class="bg-primary-container w-16 h-16 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+<span class="material-symbols-outlined text-3xl text-[#22C55E]">account_balance_wallet</span>
+</div>
+<div>
+<h3 class="font-h2 text-white mb-2">Bilanço Paneli</h3>
+<p class="text-slate-400 text-sm font-body-sm mb-6">Gelir-gider tabloları ve aidat takibini görüntüleyin.</p>
+<div class="text-[#22C55E] font-bold text-lg font-h3">₺ 142.500,00</div>
+</div>
+</a>
+</div>
+<!-- Secondary Activity Section -->
+</main>
+<!-- Footer Cluster -->
+<footer class="bg-slate-50 dark:bg-slate-950 border-t border-white/5 w-full py-12">
+<div class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-6">
+<div class="font-bold text-[#1E3A5F] dark:text-white font-manrope">Hizmet Plus</div>
+<div class="flex gap-8">
+<a class="text-slate-500 hover:text-[#22C55E] font-manrope text-xs transition-colors" href="#">Hakkımızda</a>
+<a class="text-slate-500 hover:text-[#22C55E] font-manrope text-xs transition-colors" href="#">Çözümler</a>
+<a class="text-slate-500 hover:text-[#22C55E] font-manrope text-xs transition-colors" href="#">Destek</a>
+<a class="text-slate-500 hover:text-[#22C55E] font-manrope text-xs transition-colors" href="#">İletişim</a>
+</div>
+<div class="font-manrope text-xs text-slate-500">
+                © 2024 Hizmet Plus. Kurumsal Çözümler.
+            </div>
+</div>
+</footer>
+<!-- Floating Action Button for Dashboard -->
+<div class="fixed bottom-8 right-8 z-50">
+<button class="bg-[#22C55E] text-white p-4 rounded-full shadow-2xl hover:scale-110 active:scale-90 transition-all flex items-center justify-center">
+<span class="material-symbols-outlined text-2xl">help_outline</span>
+</button>
+</div>
+</body></html>
